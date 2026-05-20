@@ -1,0 +1,57 @@
+<!-- 
+  COOKED — Game Placeholder
+  ══════════════════════════════════════════════════════════════
+  Replace this file with your actual game!
+
+  HOW TO ADD YOUR GAME:
+  ─────────────────────
+  1. Copy your entire game folder into /public/game/
+     Your game's main file should be at: /public/game/index.html
+  
+  2. To automatically save scores to the leaderboard, add this
+     JavaScript to your game's "game over" / score screen:
+  
+     // Call this when the player's game ends
+     function submitScore(finalScore) {
+       window.parent.postMessage(
+         { type: 'GAME_SCORE', score: finalScore },
+         '*'
+       );
+     }
+  
+  3. The leaderboard updates automatically after score is received.
+  
+  4. If your game can't use postMessage, players can manually
+     enter their score using the input box below the game.
+  ══════════════════════════════════════════════════════════════
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0D0D0D;
+      color: #ffffff;
+      font-family: 'JetBrains Mono', monospace;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      gap: 16px;
+    }
+    h1 { font-size: 2rem; color: #FF453A; letter-spacing: 0.2em; }
+    p  { color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <h1>GAME LOADING…</h1>
+  <p>Drop your game files in /public/game/</p>
+  <p>See /public/game/index.html for instructions</p>
+</body>
+</html>
